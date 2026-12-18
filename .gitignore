@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+
+# Local hardware export archive
+/PALAPA_Hardware_Export.zip

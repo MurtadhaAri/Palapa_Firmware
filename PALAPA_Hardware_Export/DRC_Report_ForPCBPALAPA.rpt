@@ -1,0 +1,113 @@
+** Drc report for palapa_controller_board.kicad_pcb **
+** Created on 2026-12-19T04:18:58 **
+** Report includes: Errors, Warnings **
+
+** Found 29 DRC violations **
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(168.0000 mm, 136.5800 mm): Footprint R11
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(199.5000 mm, 95.0000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(184.0000 mm, 136.5000 mm): Footprint R10
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(201.2500 mm, 59.7500 mm): Footprint H2
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(199.5000 mm, 115.0000 mm): Footprint J6
+[lib_footprint_mismatch]: Footprint 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(106.0000 mm, 74.5000 mm): Footprint J8
+[lib_footprint_mismatch]: Footprint 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(106.0000 mm, 107.5000 mm): Footprint J11
+[lib_footprint_mismatch]: Footprint 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(106.0000 mm, 118.5000 mm): Footprint J12
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(111.5000 mm, 137.0000 mm): Footprint R15
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(105.0000 mm, 144.7500 mm): Footprint H3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'PCM_Espressif'
+    Local override; warning
+    @(137.1400 mm, 70.2800 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(127.0000 mm, 137.0000 mm): Footprint R14
+[lib_footprint_mismatch]: Footprint 'TO-92_Inline_Wide' does not match copy in library 'Package_TO_SOT_THT'
+    Local override; warning
+    @(172.3100 mm, 85.0000 mm): Footprint Q3
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(199.5000 mm, 136.0800 mm): Footprint J7
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(200.7500 mm, 144.2500 mm): Footprint H4
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'
+    Local override; warning
+    @(199.5000 mm, 76.5800 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(105.0000 mm, 59.7500 mm): Footprint H1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(119.0000 mm, 137.0000 mm): Footprint R13
+[lib_footprint_mismatch]: Footprint 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(106.0000 mm, 96.5000 mm): Footprint J10
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(176.0000 mm, 136.5800 mm): Footprint R12
+[lib_footprint_mismatch]: Footprint 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(105.9750 mm, 85.5000 mm): Footprint J9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(110.1300 mm, 135.1900 mm): Rectangle of R15 on F.Silkscreen
+    @(109.1300 mm, 131.9200 mm): Reference field of R15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(124.6300 mm, 131.9200 mm): Reference field of R14
+    @(125.6300 mm, 135.1900 mm): Rectangle of R14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(117.6300 mm, 135.1900 mm): Rectangle of R13 on F.Silkscreen
+    @(116.6300 mm, 131.9200 mm): Reference field of R13
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(192.8000 mm, 109.9200 mm): PCB text '-' on F.Silkscreen
+    @(192.2000 mm, 110.0000 mm): Reference field of D2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(169.9200 mm, 112.3700 mm): Reference field of R4
+    @(170.0000 mm, 113.1300 mm): Reference field of R3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(166.6300 mm, 134.7700 mm): Rectangle of R11 on F.Silkscreen
+    @(165.6300 mm, 131.5000 mm): Reference field of R11
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(173.6300 mm, 131.5000 mm): Reference field of R12
+    @(174.6300 mm, 134.7700 mm): Rectangle of R12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(181.6300 mm, 131.4200 mm): Reference field of R10
+    @(182.6300 mm, 134.6900 mm): Rectangle of R10 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
